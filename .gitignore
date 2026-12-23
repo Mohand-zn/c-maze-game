@@ -1,0 +1,13 @@
+
+# Compiled executable
+maze
+
+# Object files
+*.o
+
+# Debug files
+*.out
+
+# IDE settings
+.vscode/
+.idea/
