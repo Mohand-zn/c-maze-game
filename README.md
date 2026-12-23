@@ -60,3 +60,7 @@ make clean
 ## Auteur
 
 Mohand — Étudiant en informatique
+
+## Capture d'écran
+
+![Jeu de labyrinthe](screenshots/maze-game.png)
